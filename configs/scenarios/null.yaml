@@ -1,0 +1,8 @@
+scenario_name: "null"
+mode: 0
+description: "Null / control scenario — sampling variation only (no shift injected)."
+inject_type: "none"
+abrupt: true
+ramp_windows: 1
+label_delay_windows: 0
+

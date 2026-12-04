@@ -1,0 +1,23 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Raw / cached public datasets (never commit Census raw files)
+data/
+*.parquet
+*.feather
+
+# Temporary / OS files
+.DS_Store
+*.swp
+

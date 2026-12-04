@@ -1,0 +1,10 @@
+scenario_name: "calibration_drift"
+mode: 3
+description: "Calibration drift (ranking preserved) — monotone log-odds distortion holding base rate roughly fixed."
+inject_type: "calibration_drift"
+slope_a: 0.45
+shift_b: -0.65
+abrupt: true
+ramp_windows: 1
+label_delay_windows: 0
+

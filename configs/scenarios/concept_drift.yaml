@@ -1,0 +1,10 @@
+scenario_name: "concept_drift"
+mode: 5
+description: "Genuine concept drift — non-monotonic change in P(y|x) (flip x2 weight, activate former noise x8)."
+inject_type: "concept_drift"
+flip_x2_factor: -1.2
+activate_x8_beta: 1.35
+abrupt: true
+ramp_windows: 1
+label_delay_windows: 0
+

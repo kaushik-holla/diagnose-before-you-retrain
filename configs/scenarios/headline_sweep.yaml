@@ -1,0 +1,11 @@
+scenario_name: "headline_sweep"
+mode: 3
+description: "Pre-declared severity sweep for Mode 3 calibration distortion (AUC flat vs Decision Cost up)."
+# Severity parameter delta >= 0 controls log-odds distortion:
+# logit(p_distorted) = (1 - 0.55 * delta) * logit(p) + 0.85 * delta
+# At delta = 0.0 -> identity (no drift); strictly monotone for delta in [0, 1.2]
+severity_grid: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2]
+slope_coeff: -0.55
+intercept_coeff: 0.85
+kill_criterion_min_cost_increase_per_1k: 25.0
+

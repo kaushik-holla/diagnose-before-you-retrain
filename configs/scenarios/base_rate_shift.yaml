@@ -1,0 +1,9 @@
+scenario_name: "base_rate_shift"
+mode: 2
+description: "Prior / base-rate shift — P(y) shifts from 0.25 to 0.45 holding P(x|y) fixed."
+inject_type: "base_rate_shift"
+target_base_rate: 0.45
+abrupt: true
+ramp_windows: 1
+label_delay_windows: 0
+

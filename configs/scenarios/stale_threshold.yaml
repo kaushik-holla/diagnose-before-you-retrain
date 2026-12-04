@@ -1,0 +1,10 @@
+scenario_name: "stale_threshold"
+mode: 4
+description: "Stale decision threshold — data unchanged, business cost ratio c_FP:c_FN shifts so optimal t* moves."
+inject_type: "stale_threshold"
+new_cost_fp: 2.5
+new_cost_fn: 2.5
+abrupt: true
+ramp_windows: 1
+label_delay_windows: 0
+
