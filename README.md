@@ -18,6 +18,7 @@ Start with [`notebooks/01_end_to_end_walkthrough.ipynb`](notebooks/01_end_to_end
 
 ## Key Results & Artifacts
 
+- **Presentation slides (PyData Global 2026):** [`slides/Retrain-Recalibrate-or-Neither_PyData-Global-2026.pdf`](slides/Retrain-Recalibrate-or-Neither_PyData-Global-2026.pdf)
 - **Slide-ready metrics:** [`RESULTS.md`](RESULTS.md)
 - **Saved figures:** [`figures/`](figures/)
 - **Dataset documentation & attributions:** [`DATA.md`](DATA.md)
